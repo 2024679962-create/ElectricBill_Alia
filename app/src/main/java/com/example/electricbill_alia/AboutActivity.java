@@ -22,7 +22,7 @@ public class AboutActivity extends AppCompatActivity {
         TextView tvGithub = findViewById(R.id.tvGithubUrl);
         tvGithub.setOnClickListener(v -> {
             Intent i = new Intent(Intent.ACTION_VIEW,
-                    Uri.parse("https://github.com/username/electbill"));
+                    Uri.parse("https://github.com/2024679962-create/ElectricBill_Alia"));
             startActivity(i);
         });
 

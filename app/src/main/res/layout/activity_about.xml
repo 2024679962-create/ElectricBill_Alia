@@ -81,7 +81,7 @@
             android:id="@+id/tvGithubUrl"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="🔗 https://github.com/username/electbill"
+            android:text="🔗 https://github.com/2024679962-create/ElectricBill_Alia"
             android:textColor="#1565C0"
             android:textStyle="bold"
             android:autoLink="web"
