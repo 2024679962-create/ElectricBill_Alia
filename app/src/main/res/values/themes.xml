@@ -1,0 +1,13 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.ElectricBill_Alia" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your light theme here. -->
+        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+        <item name="colorPrimary">#F57C00</item>
+        <item name="colorPrimaryVariant">#E65100</item>
+        <item name="colorSecondary">#2E7D32</item>
+    </style>
+
+
+    <style name="Theme.ElectricBill_Alia" parent="Base.Theme.ElectricBill_Alia" />
+</resources>
